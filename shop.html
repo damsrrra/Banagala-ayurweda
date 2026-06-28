@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Remedies | Banagala Apothecary</title>
+    <meta name="description" content="Browse our organic apothecary collection. Bio-available tinctures, daily capsules, therapeutic teas, and steam-distilled essential oils. Sourced from Banagala, Sri Lanka.">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="headerLogo">
+                <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="logo-img">
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link active">Shop Remedies</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-btn" id="cartOpenBtn" aria-label="Open Cart Bag">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="nav-btn mobile-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Shop Layout Section -->
+    <section class="section-padding" style="padding-top: var(--spacing-md);">
+        <div class="container">
+            <div class="shop-layout">
+                
+                <!-- Sidebar Filters -->
+                <aside class="shop-sidebar">
+                    <div class="sidebar-widget">
+                        <div class="search-bar">
+                            <i class="fas fa-search"></i>
+                            <input type="text" id="productSearch" placeholder="Search remedies..." oninput="filterAndRenderProducts()">
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-widget">
+                        <h4 class="sidebar-title">Categories</h4>
+                        <ul class="category-list">
+                            <li>
+                                <div class="category-link active" data-category="all" onclick="setCategoryFilter('all')">
+                                    <span>All Remedies</span>
+                                    <span class="category-count" id="count-all">0</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="category-link" data-category="tinctures" onclick="setCategoryFilter('tinctures')">
+                                    <span>Tinctures & Extracts</span>
+                                    <span class="category-count" id="count-tinctures">0</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="category-link" data-category="supplements" onclick="setCategoryFilter('supplements')">
+                                    <span>Daily Supplements</span>
+                                    <span class="category-count" id="count-supplements">0</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="category-link" data-category="teas" onclick="setCategoryFilter('teas')">
+                                    <span>Herbal Teas</span>
+                                    <span class="category-count" id="count-teas">0</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="category-link" data-category="oils" onclick="setCategoryFilter('oils')">
+                                    <span>Essential Oils</span>
+                                    <span class="category-count" id="count-oils">0</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-widget" style="margin-top: 3rem; background-color: var(--color-forest-pale); padding: 1.5rem; border-radius: var(--border-radius-md); border: 1px solid rgba(130, 36, 35, 0.1);">
+                        <h5 style="color: var(--color-forest-dark); font-size: 0.95rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 5px;"><i class="fas fa-prescription-bottle-medical" style="color: var(--color-gold);"></i> Holistic Advisory</h5>
+                        <p style="font-size: 0.75rem; font-weight: 300; line-height: 1.5; color: var(--color-charcoal);">All our products are raw, organic, and ethically sourced. Need advice on choosing a customized remedy regimen? Drop us a note via our <a href="contact.html" style="color: var(--color-forest-medium); font-weight: 600; text-decoration: underline;">Contact Page</a>.</p>
+                    </div>
+                </aside>
+
+                <!-- Product Grid and Topbar -->
+                <main>
+                    <div class="shop-topbar">
+                        <div class="shop-results-count">
+                            Showing <span id="resultsCount">0</span> of <span id="totalCount">0</span> remedies
+                        </div>
+                        <div class="sort-select-wrapper">
+                            <label for="sortBy">Sort By</label>
+                            <select id="sortBy" onchange="filterAndRenderProducts()">
+                                <option value="featured">Featured</option>
+                                <option value="price-asc">Price: Low to High</option>
+                                <option value="price-desc">Price: High to Low</option>
+                                <option value="rating">Customer Rating</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="product-grid" id="shopProductsGrid">
+                        <!-- Loaded dynamically via JavaScript -->
+                    </div>
+                    
+                    <div class="empty-cart-message" id="shopEmptyMessage" style="display: none; padding: 5rem 0;">
+                        <i class="fas fa-search-minus" style="font-size: 3rem; color: var(--color-gray-light); margin-bottom: 1rem;"></i>
+                        <h3>No remedies found</h3>
+                        <p>We couldn't find any remedies matching your criteria. Try adjusting your search keywords or filters.</p>
+                        <button class="btn btn-secondary" onclick="resetFilters()" style="margin-top: 1.5rem;">Reset Filters</button>
+                    </div>
+                </main>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+            
+            <!-- Column 1: Vision & Catchy Slogan -->
+            <div class="footer-col">
+                <h4>Get In Touch With Us</h4>
+                <p class="footer-vision">OUR VISION IS TO AWARD A "HEALTHY TOMORROW" TO EVERYONE.</p>
+            </div>
+            
+            <!-- Column 2: Circular Seal Logo & Social Icons -->
+            <div class="footer-col">
+                <div class="footer-seal-wrapper">
+                    <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="footer-logo-img">
+                </div>
+                
+                <div class="footer-social-links">
+                    <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+            
+            <!-- Column 3: Important Links -->
+            <div class="footer-col">
+                <h4>Important Links</h4>
+                <div class="footer-links-list">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#" onclick="setCategoryFilter('all'); return false;">Shipping Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Media Kit</a>
+                </div>
+            </div>
+            
+        </div>
+        
+        <!-- Bottom horizontal contacts line and copyright -->
+        <div class="container footer-bottom-bar">
+            <div class="footer-contacts-line">
+                <span>+94 (57) 223-9045</span>
+                <span>Banagala Estate, Ella-Wellawaya Road, Badulla District, Sri Lanka</span>
+                <span>Mon-Fri 9:00AM - 5:30PM</span>
+            </div>
+            <p>&copy; 2026 Banagala Ayurveda OSU. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        let activeCategory = "all";
+
+        document.addEventListener("DOMContentLoaded", () => {
+            // Read query parameters for category filtering
+            const urlParams = new URLSearchParams(window.location.search);
+            const categoryParam = urlParams.get("category");
+            
+            if (categoryParam && ["tinctures", "supplements", "teas", "oils"].includes(categoryParam)) {
+                activeCategory = categoryParam;
+            }
+
+            updateCategoryListUI();
+            calculateCategoryCounts();
+            filterAndRenderProducts();
+        });
+
+        // Calculate count of items in each category
+        function calculateCategoryCounts() {
+            document.getElementById("count-all").textContent = PRODUCTS.length;
+            document.getElementById("count-tinctures").textContent = PRODUCTS.filter(p => p.category === "tinctures").length;
+            document.getElementById("count-supplements").textContent = PRODUCTS.filter(p => p.category === "supplements").length;
+            document.getElementById("count-teas").textContent = PRODUCTS.filter(p => p.category === "teas").length;
+            document.getElementById("count-oils").textContent = PRODUCTS.filter(p => p.category === "oils").length;
+        }
+
+        // Set Category filter
+        window.setCategoryFilter = function(cat) {
+            activeCategory = cat;
+            updateCategoryListUI();
+            filterAndRenderProducts();
+            
+            // Clean browser URL query param nicely
+            const newUrl = window.location.protocol + "//" + window.location.host + window.location.pathname + (cat !== 'all' ? `?category=${cat}` : '');
+            window.history.pushState({ path: newUrl }, '', newUrl);
+        };
+
+        // Update active class in sidebar category links
+        function updateCategoryListUI() {
+            const links = document.querySelectorAll(".category-link");
+            links.forEach(link => {
+                const cat = link.getAttribute("data-category");
+                if (cat === activeCategory) {
+                    link.classList.add("active");
+                } else {
+                    link.classList.remove("active");
+                }
+            });
+        }
+
+        // Reset all search and category filters
+        window.resetFilters = function() {
+            document.getElementById("productSearch").value = "";
+            document.getElementById("sortBy").value = "featured";
+            setCategoryFilter("all");
+        };
+
+        // Main filter, sort and render logic
+        window.filterAndRenderProducts = function() {
+            const grid = document.getElementById("shopProductsGrid");
+            const emptyMsg = document.getElementById("shopEmptyMessage");
+            const searchVal = document.getElementById("productSearch").value.toLowerCase().trim();
+            const sortBy = document.getElementById("sortBy").value;
+
+            // 1. Filter
+            let filtered = PRODUCTS;
+            if (activeCategory !== "all") {
+                filtered = filtered.filter(p => p.category === activeCategory);
+            }
+            if (searchVal !== "") {
+                filtered = filtered.filter(p => 
+                    p.name.toLowerCase().includes(searchVal) || 
+                    p.description.toLowerCase().includes(searchVal) ||
+                    p.ingredients.toLowerCase().includes(searchVal)
+                );
+            }
+
+            // 2. Sort
+            if (sortBy === "price-asc") {
+                filtered.sort((a, b) => a.price - b.price);
+            } else if (sortBy === "price-desc") {
+                filtered.sort((a, b) => b.price - a.price);
+            } else if (sortBy === "rating") {
+                filtered.sort((a, b) => b.rating - a.rating);
+            } else {
+                // Featured default sort (we just maintain products.js original array order or by id)
+                filtered.sort((a, b) => a.id.localeCompare(b.id));
+            }
+
+            // 3. Update top statistics count
+            document.getElementById("resultsCount").textContent = filtered.length;
+            document.getElementById("totalCount").textContent = PRODUCTS.length;
+
+            // 4. Render
+            if (filtered.length === 0) {
+                grid.style.display = "none";
+                emptyMsg.style.display = "block";
+            } else {
+                grid.style.display = "grid";
+                emptyMsg.style.display = "none";
+
+                let html = "";
+                filtered.forEach(product => {
+                    let starsHTML = "";
+                    for (let i = 1; i <= 5; i++) {
+                        if (i <= Math.floor(product.rating)) {
+                            starsHTML += '<i class="fas fa-star"></i>';
+                        } else {
+                            starsHTML += '<i class="far fa-star"></i>';
+                        }
+                    }
+
+                    html += `
+                        <div class="product-card">
+                            <div class="product-img-wrapper" data-action="view-product" data-id="${product.id}">
+                                ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                                <img src="${product.image}" alt="${product.name}">
+                                <div class="product-actions-overlay">
+                                    <button class="action-btn" data-action="add-to-cart" data-id="${product.id}" title="Add to Bag">
+                                        <i class="fas fa-shopping-bag"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="view-product" data-id="${product.id}" title="Quick View">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-cat">${product.categoryName}</span>
+                                <h3 class="product-title" data-action="view-product" data-id="${product.id}">${product.name}</h3>
+                                <div class="product-meta-row">
+                                    <span class="product-price">$${product.price.toFixed(2)}</span>
+                                    <div class="rating-stars">
+                                        ${starsHTML}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+                grid.innerHTML = html;
+            }
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Banagala Apothecary</title>
+    <meta name="description"
+        content="Get in touch with Banagala. Drop us a note for customer support, consultation services, wholesale requests, or visit our Sri Lanka sanctuary location.">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="headerLogo">
+                <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="shop.html" class="nav-link">Shop Remedies</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-btn" id="cartOpenBtn" aria-label="Open Cart Bag">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="nav-btn mobile-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Page Header -->
+    <section class="about-hero">
+        <div class="about-hero-bg">
+            <img src="images/about_us_farm.png"
+                alt="Panoramic view of terraced herb farms in the mountains of Sri Lanka">
+        </div>
+        <div class="about-hero-content">
+            <h1>Contact Us</h1>
+            <p>Reach out to our herbal advisory team.</p>
+        </div>
+    </section>
+
+
+    <!-- Contact Grid Section -->
+    <section class="section-padding" style="background-color: var(--color-cream);">
+        <div class="container contact-grid">
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <h3>Send Us a Note</h3>
+                <p>Have questions about a formulation, dosage, or an order? Fill out the details below.</p>
+
+                <form id="contactForm" onsubmit="event.preventDefault(); handleContactSubmit();">
+                    <div class="form-group-row">
+                        <div class="form-group">
+                            <label for="contactFirstName">First Name</label>
+                            <input type="text" id="contactFirstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactLastName">Last Name</label>
+                            <input type="text" id="contactLastName" required placeholder="Doe">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="contactSubject">How Can We Help?</label>
+                        <select id="contactSubject" required>
+                            <option value="" disabled selected>Select an option...</option>
+                            <option value="advisory">Herbal Consultation & Advice</option>
+                            <option value="orders">Order Status & Shipping Support</option>
+                            <option value="wholesale">Wholesale & Partnership</option>
+                            <option value="press">Press & Media Inquiries</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Your Message</label>
+                        <textarea id="contactMessage" rows="5" required
+                            placeholder="Write your message here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Message</button>
+                </form>
+
+                <div class="form-success-alert" id="contactSuccess">
+                    <i class="fas fa-check-circle"
+                        style="font-size: 2rem; margin-bottom: 0.5rem; display: block; color: var(--color-gold);"></i>
+                    <strong>Message Sent Successfully!</strong><br>
+                    Thank you for reaching out. Our care circles will review your request and get back to you within 24
+                    hours.
+                </div>
+            </div>
+
+            <!-- Contact Details & Map -->
+            <div class="contact-info-panel">
+                <div>
+                    <div class="info-block">
+                        <h4><i class="fas fa-map-marker-alt"></i> The Sanctuary</h4>
+                        <p>Banagala Estate, Pugoda,</p>
+                        <p>Gampaha District,pugoda, Sri Lanka</p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4><i class="fas fa-phone-alt"></i> Call Us</h4>
+                        <p>Local Line: <a href="tel:+94572239045">+94 (57) 223-9045</a></p>
+                        <p>Support Line: <a href="tel:+94572239046">+94 (57) 223-9046</a></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4><i class="fas fa-envelope"></i> Email Support</h4>
+                        <p>Client Care: <a href="mailto:care@banagala.com">care@banagala.com</a></p>
+                        <p>Partnerships: <a href="mailto:wholesale@banagala.com">wholesale@banagala.com</a></p>
+                    </div>
+
+                    <div class="info-block">
+                        <h4><i class="fas fa-clock"></i> Sanctuary Hours</h4>
+                        <p>Monday - Friday: 9:00 AM - 5:30 PM (SLST)</p>
+                        <p>Saturday: 10:00 AM - 3:00 PM (SLST)</p>
+                        <p>Sunday: Closed</p>
+                    </div>
+                </div>
+
+                <!-- Grayscale Styled OpenStreetMap Frame -->
+                <div class="map-placeholder">
+                    <iframe title="Banagala Ella Sri Lanka Location Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15848.118742012028!2d81.04253303649666!3d6.862417748464676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae4658e3e4a29a3%3A0x8fc23f6e1f0e4b8!2sElla%2C%20Sri%20Lanka!5e0!3m2!1sen!2sus!4v1780603739434!5m2!1sen!2sus"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="section-padding faq-section" id="faqs">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub">Frequently Answered</span>
+                <h2>Common Inquiries</h2>
+                <p>Have quick questions? Browse through our frequently asked questions regarding shipping, security, and
+                    herbal safety.</p>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>How are your botanical remedies packaged?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>All our products are bottled in protective, medical-grade dark amber glass. This filters out
+                            harmful UV light to prevent oxidation, preserving the therapeutic potency of active enzymes
+                            and volatile essential oils. All shipping cardboard is 100% recycled and printed with
+                            soy-based ink.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Are your herbal extracts safe to use alongside regular medications?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>While our remedies are completely natural and organic, active herbs can interact with
+                            pharmaceutical medications (especially blood thinners and blood pressure regulators). We
+                            highly recommend consulting with your general practitioner or primary care doctor before
+                            initiating any new herbal supplement regimen.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Do you offer global shipping?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We ship globally using priority, carbon-neutral shipping partners. Shipping times
+                            generally range between 5-10 business days depending on customs clearances. Local orders
+                            inside Sri Lanka are dispatched via local express services and arrive within 48 hours.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What is the shelf life of your tinctures and teas?</span>
+                        <i class="fas fa-chevron-down faq-icon"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Our liquid tinctures (which use organic grain alcohol as a natural solvent and preservative)
+                            have a stable shelf life of 3-5 years if stored in a cool, dark environment. Our capsules
+                            and loose teas are best used within 18 months of opening to ensure you receive maximum
+                            botanical potency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+
+            <!-- Column 1: Vision & Catchy Slogan -->
+            <div class="footer-col">
+                <h4>Get In Touch With Us</h4>
+                <p class="footer-vision">OUR VISION IS TO AWARD A "HEALTHY TOMORROW" TO EVERYONE.</p>
+            </div>
+
+            <!-- Column 2: Circular Seal Logo & Social Icons -->
+            <div class="footer-col">
+                <div class="footer-seal-wrapper">
+                    <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="footer-logo-img">
+                </div>
+
+                <div class="footer-social-links">
+                    <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 3: Important Links -->
+            <div class="footer-col">
+                <h4>Important Links</h4>
+                <div class="footer-links-list">
+                    <a href="#">Privacy Policy</a>
+                    <a href="shop.html">Shipping Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Media Kit</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom horizontal contacts line and copyright -->
+        <div class="container footer-bottom-bar">
+            <div class="footer-contacts-line">
+                <span>+94 (57) 223-9045</span>
+                <span>Banagala Estate, Ella-Wellawaya Road, Badulla District, Sri Lanka</span>
+                <span>Mon-Fri 9:00AM - 5:30PM</span>
+            </div>
+            <p>&copy; 2026 Banagala Ayurveda OSU. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        // Form submission logic
+        function handleContactSubmit() {
+            const form = document.getElementById("contactForm");
+            const alert = document.getElementById("contactSuccess");
+            if (form && alert) {
+                form.style.display = "none";
+                alert.style.display = "block";
+            }
+        }
+
+        // FAQ accordion logic
+        document.addEventListener("DOMContentLoaded", () => {
+            const faqQuestions = document.querySelectorAll(".faq-question");
+            faqQuestions.forEach(q => {
+                q.addEventListener("click", () => {
+                    const item = q.parentElement;
+                    const isActive = item.classList.contains("active");
+
+                    // Close all FAQs first for clean behavior
+                    document.querySelectorAll(".faq-item").forEach(el => el.classList.remove("active"));
+
+                    if (!isActive) {
+                        item.classList.add("active");
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

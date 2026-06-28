@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banagala | Premium Organic Herbal Medicine</title>
+    <meta name="description"
+        content="Discover Banagala. Modern apothecary formulations, ethically harvested in Sri Lanka's pristine highlands. Premium organic tinctures, teas, capsules, and essential oils.">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo" id="headerLogo">
+                <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="logo-img">
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="shop.html" class="nav-link">Shop Remedies</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-btn" id="cartOpenBtn" aria-label="Open Cart Bag">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="nav-btn mobile-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Hero Banner Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-tagline">ANCIENT BOTANICAL WISDOM</span>
+                <h1>Pure Remedies.<br>Cultivated with Soul.</h1>
+                <p>From the misty, biodiverse highlands of Banagala, Sri Lanka, we harvest organic adaptogens and
+                    healing plants to restore and align your body's natural state.</p>
+                <div class="hero-buttons">
+                    <a href="shop.html" class="btn btn-gold btn-pill">Explore Remedies</a>
+                    <a href="about.html" class="btn btn-heritage btn-pill">Our Heritage</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-slider">
+            <article class="hero-slide">
+                <div class="hero-bg">
+                    <img src="images/hero_books.jpg"
+                        alt="Traditional Ayurvedic books, leaf scroll, oil pipes, and fresh leaves on a table">
+                </div>
+            </article>
+
+            <article class="hero-slide">
+                <div class="hero-bg">
+                    <img src="images/ChatGPT Image mos.jpg"
+                        alt="Herbal ingredients arranged in a calm apothecary setting">
+                </div>
+            </article>
+
+            <article class="hero-slide">
+                <div class="hero-bg">
+                    <img src="images/ChatGPT Image kesh.jpg" alt="Fresh herbal remedy ingredients on a wooden table">
+                </div>
+            </article>
+        </div>
+
+        <div class="hero-dots" aria-label="Hero slide navigation"></div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="section-padding" style="background-color: var(--color-white);">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub">The Banagala Standard</span>
+                <h2>Sustainably Crafted</h2>
+                <p>We blend timeless Ayurvedic knowledge with clean modern extraction sciences to create pure,
+                    high-potency herbal remedies.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3>100% Organic Soil</h3>
+                    <p>Every root, flower, and herb is grown in biodynamic soil free from synthetic pesticides,
+                        herbicides, or heavy metals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Ethical Harvesting</h3>
+                    <p>We partner with generational Sri Lankan farmers to cultivate botanicals at their peak potency,
+                        supporting local community equity.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Scientific Synergy</h3>
+                    <p>Our gentle solvent-free extraction methods preserve the plant's complete biochemical fingerprint
+                        for maximal cellular bioavailability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Grid -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub">Daily Rituals</span>
+                <h2>Best Selling Remedies</h2>
+                <p>Nourish your body and focus your mind with our most requested artisan herbal formulations.</p>
+            </div>
+
+            <div class="product-grid" id="featuredProductsGrid">
+                <!-- Loaded via scripts for better maintainability -->
+            </div>
+
+            <div class="text-center" style="margin-top: 3.5rem;">
+                <a href="shop.html" class="btn btn-primary">View Full Apothecary</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Teaser Section -->
+    <section class="section-padding about-teaser">
+        <div class="container about-teaser-grid">
+            <div class="about-teaser-img">
+                <img src="images/about_us_farm.png"
+                    alt="Scenic green tea gardens and herbal medicine farm in Sri Lanka">
+            </div>
+            <div class="about-teaser-text">
+                <div class="section-header" style="text-align: left; margin-bottom: 2rem;">
+                    <span class="sub" style="display: inline-block;">Our Sanctuary</span>
+                    <h3 style="font-size: 2.2rem; color: var(--color-forest-dark);">Harvested from Banagala</h3>
+                </div>
+                <p>Deep within the humid, misty mountains of Sri Lanka lies the Banagala Estate. This unique ecosystem
+                    combines ancient volcanic soil, pure mountain spring water, and clean high-altitude air.</p>
+                <p>Here, we cultivate heirloom varieties of adaptogens, anti-inflammatory roots, and calming flowers. We
+                    harvest each plant by hand in accordance with natural cycles to ensure maximum herbal frequency and
+                    healing potency.</p>
+
+                <div class="about-teaser-bullets">
+                    <div class="about-teaser-bullet">
+                        <i class="fas fa-seedling"></i>
+                        <span>Slow-Grown Botanicals (Never Forced)</span>
+                    </div>
+                    <div class="about-teaser-bullet">
+                        <i class="fas fa-tint"></i>
+                        <span>Irrigated exclusively with natural mountain springs</span>
+                    </div>
+                    <div class="about-teaser-bullet">
+                        <i class="fas fa-sun"></i>
+                        <span>Solar-dried in clean woodhouses to lock in volatile oils</span>
+                    </div>
+                </div>
+
+                <a href="about.html" class="btn btn-secondary">Learn Our Story</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Client Testimonials — Wall of Love -->
+    <section class="section-padding testimonial-wall-section" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="sub">Wall of Love</span>
+                <h2>What Our Clients Say</h2>
+                <p>Real stories from our community of wellness seekers across Sri Lanka and beyond.</p>
+            </div>
+
+            <div class="wall-masonry">
+
+                <!-- COL 1 -->
+                <div class="wall-col">
+                    <!-- VIDEO CARD 1 -->
+                    <div class="wall-card wall-card--video">
+                        <div class="wall-video-wrap">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Testimonial – Kasun Perera"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="wall-card-body">
+                            <div class="wall-profile">
+                                <div class="wall-avatar">K</div>
+                                <div>
+                                    <strong>Kasun Perera</strong>
+                                    <span>Wellness Coach</span>
+                                </div>
+                            </div>
+                            <div class="wall-stars">★★★★★</div>
+                            <p>"Banagala tinctures transformed my morning routine. My energy levels are incredible now."
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- TEXT CARD -->
+                    <div class="wall-card wall-card--text">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #5b7553;">N</div>
+                            <div>
+                                <strong>Nimali Fernando</strong>
+                                <span>Yoga Instructor, Colombo</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>Thank you Banagala for these amazing natural remedies. My students love the calming tea
+                            blends!</p>
+                    </div>
+
+                    <!-- TEXT CARD -->
+                    <div class="wall-card wall-card--text">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #8b6914;">D</div>
+                            <div>
+                                <strong>Dinesh Jayawardena</strong>
+                                <span>Founder, GreenLife LK</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>❤️ The quality is unmatched… pure organic and you can really taste the difference. Thank you
+                            for keeping it authentic!</p>
+                    </div>
+                </div>
+
+                <!-- COL 2 -->
+                <div class="wall-col">
+                    <!-- TEXT CARD -->
+                    <div class="wall-card wall-card--text">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #2d6a8f;">R</div>
+                            <div>
+                                <strong>Ruwan Silva</strong>
+                                <span>Ayurveda Practitioner</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>Amazing formulations. The cold-press extraction really preserves the potency. I recommend
+                            Banagala to all my patients.</p>
+                    </div>
+
+                    <!-- VIDEO CARD 2 -->
+                    <div class="wall-card wall-card--video">
+                        <div class="wall-video-wrap">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Testimonial – Sachini Dias"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="wall-card-body">
+                            <div class="wall-profile">
+                                <div class="wall-avatar" style="background: #9b2d5e;">S</div>
+                                <div>
+                                    <strong>Sachini Dias</strong>
+                                    <span>Herbal Enthusiast</span>
+                                </div>
+                            </div>
+                            <div class="wall-stars">★★★★★</div>
+                            <p>"Banagala makes it so easy to incorporate Ayurveda into daily life. The capsules and teas
+                                are my essentials."</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- COL 3 -->
+                <div class="wall-col">
+                    <!-- TEXT CARD -->
+                    <div class="wall-card wall-card--text">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #3a7ca5;">M</div>
+                            <div>
+                                <strong>Malika Rathnayake</strong>
+                                <span>Vice President, HealWell Corp</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>Can't remember the last time we introduced a new wellness product to our team that was
+                            received with such enthusiasm and positivity.</p>
+                    </div>
+
+                    <!-- VIDEO CARD 3 -->
+                    <div class="wall-card wall-card--video wall-card--video-tall">
+                        <div class="wall-video-wrap">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Testimonial – Amal Bandara"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="wall-card-body">
+                            <div class="wall-profile">
+                                <div class="wall-avatar" style="background: #2a5934;">A</div>
+                                <div>
+                                    <strong>Amal Bandara</strong>
+                                    <span>CEO, Nature's Path LK</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- TEXT CARD -->
+                    <div class="wall-card wall-card--text">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #6b4c8a;">T</div>
+                            <div>
+                                <strong>Tharushi Wickrama</strong>
+                                <span>Health Blogger</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>I made a detailed review on the Ashwagandha tincture — the results after 30 days were
+                            remarkable. Pure, potent, and trustworthy.</p>
+                    </div>
+                </div>
+
+                <!-- COL 4 -->
+                <div class="wall-col">
+                    <!-- TEXT CARD (long) -->
+                    <div class="wall-card wall-card--text wall-card--featured">
+                        <div class="wall-profile">
+                            <div class="wall-avatar" style="background: #c0392b;">P</div>
+                            <div>
+                                <strong>Priyantha Kumara</strong>
+                                <span>Traditional Medicine<br>Practitioner &amp; Educator</span>
+                            </div>
+                        </div>
+                        <div class="wall-stars">★★★★★</div>
+                        <p>Banagala offers an intuitive and authentic approach to traditional Sri Lankan herbal
+                            medicine.</p>
+                        <p>Their commitment to organic farming and cold-extraction methods ensures every product retains
+                            its full healing potential. This is an INCREDIBLE brand — it allows you to experience the
+                            true power of Ayurveda. It's really made natural wellness accessible to everyone. Thank you
+                            Banagala!</p>
+                    </div>
+
+                    <!-- VIDEO CARD 4 -->
+                    <div class="wall-card wall-card--video">
+                        <div class="wall-video-wrap">
+                            <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Testimonial – Ishara Mendis"
+                                frameborder="0"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                allowfullscreen loading="lazy"></iframe>
+                        </div>
+                        <div class="wall-card-body">
+                            <div class="wall-profile">
+                                <div class="wall-avatar" style="background: #1a6b4b;">I</div>
+                                <div>
+                                    <strong>Ishara Mendis</strong>
+                                    <span>Naturopath, Kandy</span>
+                                </div>
+                            </div>
+                            <div class="wall-stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Decorative Pattern Separator -->
+    <div class="decorative-ribbon"></div>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-grid">
+
+            <!-- Column 1: Vision & Catchy Slogan -->
+            <div class="footer-col">
+                <h4>Get In Touch With Us</h4>
+                <p class="footer-vision">OUR VISION IS TO AWARD A "HEALTHY TOMORROW" TO EVERYONE.</p>
+            </div>
+
+            <!-- Column 2: Circular Seal Logo & Social Icons -->
+            <div class="footer-col">
+                <div class="footer-seal-wrapper">
+                    <img src="images/logo.jpg" alt="Banagala Ayurveda OSU Logo" class="footer-logo-img">
+                </div>
+
+                <!-- Social media circular icons in charcoal color matching screenshot -->
+                <div class="footer-social-links">
+                    <a href="#" class="footer-social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="footer-social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Column 3: Important Links -->
+            <div class="footer-col">
+                <h4>Important Links</h4>
+                <div class="footer-links-list">
+                    <a href="#">Privacy Policy</a>
+                    <a href="shop.html">Shipping Details</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Media Kit</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Bottom horizontal contacts line and copyright -->
+        <div class="container footer-bottom-bar">
+            <div class="footer-contacts-line">
+                <span>+94 (57) 223-9045</span>
+                <span>Banagala Estate, Pugoda, Sri Lanka</span>
+                <span>Mon-Fri 9:00AM - 5:30PM</span>
+            </div>
+            <p>&copy; 2026 Banagala Ayurveda OSU. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="products.js"></script>
+    <script src="cart.js"></script>
+    <script>
+        // Populate featured products dynamically
+        document.addEventListener("DOMContentLoaded", () => {
+            const featuredGrid = document.getElementById("featuredProductsGrid");
+            if (featuredGrid) {
+                // Get top 3 best-selling remedies by rating and review count
+                const featured = PRODUCTS
+                    .slice()
+                    .sort((a, b) => {
+                        if (b.rating !== a.rating) return b.rating - a.rating;
+                        return b.ratingCount - a.ratingCount;
+                    })
+                    .slice(0, 3);
+                let html = "";
+
+                featured.forEach(product => {
+                    let starsHTML = "";
+                    for (let i = 1; i <= 5; i++) {
+                        if (i <= Math.floor(product.rating)) {
+                            starsHTML += '<i class="fas fa-star"></i>';
+                        } else {
+                            starsHTML += '<i class="far fa-star"></i>';
+                        }
+                    }
+
+                    html += `
+                        <div class="product-card">
+                            <div class="product-img-wrapper" data-action="view-product" data-id="${product.id}">
+                                ${product.badge ? `<span class="product-badge">${product.badge}</span>` : ''}
+                                <img src="${product.image}" alt="${product.name}">
+                                <div class="product-actions-overlay">
+                                    <button class="action-btn" data-action="add-to-cart" data-id="${product.id}" title="Add to Bag">
+                                        <i class="fas fa-shopping-bag"></i>
+                                    </button>
+                                    <button class="action-btn" data-action="view-product" data-id="${product.id}" title="Quick View">
+                                        <i class="fas fa-expand"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-cat">${product.categoryName}</span>
+                                <h3 class="product-title" data-action="view-product" data-id="${product.id}">${product.name}</h3>
+                                <div class="product-meta-row">
+                                    <span class="product-price">$${product.price.toFixed(2)}</span>
+                                    <div class="rating-stars">
+                                        ${starsHTML}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    `;
+                });
+                featuredGrid.innerHTML = html;
+            }
+        });
+
+        // Handle newsletter submit
+        function handleNewsletterSubmit() {
+            const form = document.getElementById("newsletterForm");
+            const alert = document.getElementById("newsletterSuccess");
+            if (form && alert) {
+                form.style.display = "none";
+                alert.style.display = "block";
+            }
+        }
+
+        // Hero slider functionality
+        (function () {
+            const heroSlider = document.querySelector('.hero-slider');
+            const heroDots = document.querySelector('.hero-dots');
+            const heroSlides = document.querySelectorAll('.hero-slide');
+            let activeIndex = 0;
+            let heroInterval;
+
+            if (!heroSlider || !heroDots || heroSlides.length <= 1) {
+                return;
+            }
+
+            function renderDots() {
+                heroDots.innerHTML = '';
+                heroSlides.forEach((_, index) => {
+                    const button = document.createElement('button');
+                    button.type = 'button';
+                    button.setAttribute('aria-label', `Show slide ${index + 1}`);
+                    button.setAttribute('aria-pressed', index === activeIndex ? 'true' : 'false');
+                    if (index === activeIndex) {
+                        button.classList.add('active');
+                    }
+                    button.addEventListener('click', () => {
+                        goToSlide(index);
+                        resetHeroInterval();
+                    });
+                    heroDots.appendChild(button);
+                });
+            }
+
+            function goToSlide(index) {
+                activeIndex = (index + heroSlides.length) % heroSlides.length;
+                heroSlider.style.transform = `translateX(-${activeIndex * 100}%)`;
+                heroDots.querySelectorAll('button').forEach((button, idx) => {
+                    button.classList.toggle('active', idx === activeIndex);
+                    button.setAttribute('aria-pressed', idx === activeIndex ? 'true' : 'false');
+                });
+            }
+
+            function startHeroInterval() {
+                heroInterval = setInterval(() => {
+                    goToSlide(activeIndex + 1);
+                }, 6000);
+            }
+
+            function resetHeroInterval() {
+                clearInterval(heroInterval);
+                startHeroInterval();
+            }
+
+            renderDots();
+            startHeroInterval();
+        })();
+    </script>
+</body>
+
+</html>
