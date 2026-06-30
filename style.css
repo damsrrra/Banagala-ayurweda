@@ -462,7 +462,7 @@ header.scrolled {
             overflow: hidden;
             display: flex;
             align-items: left;
-            justify-content: center;
+            justify-content: left;
         }
 
         .hero-slider {
